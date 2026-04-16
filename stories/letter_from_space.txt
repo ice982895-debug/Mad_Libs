@@ -1,0 +1,20 @@
+A Letter from Space
+
+Dear {name},
+
+Greetings from {place} in the {adjective} galaxy! I am {name2}, and I am a {adjective2} {noun} from the planet {planet_name}.
+
+I'm writing to tell you about my {adjective3} journey. My spaceship is {color} and travels at {number} miles per {time_unit}.
+
+Everything here is so {adjective4}! The sky is {color2}, the {noun2} is {adjective5}, and the inhabitants are {adjective6} {plural_noun} with {number2} {body_part}s.
+
+Yesterday, I {verb_past} a {adjective7} {noun3} and it {adverb} brought me to your planet.
+
+I must warn you: there's a {adjective8} {noun4} approaching {place2}! We only have {number3} {time_unit2}s to {verb} it!
+
+Can you {verb_base} by gathering {number4} {plural_noun2} and the {adjective9} {noun5}?
+
+Please respond {adverb2}. Your {adjective10} assistance is crucial!
+
+Yours in {adjective11},
+{name2}

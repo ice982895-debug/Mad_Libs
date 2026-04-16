@@ -1,0 +1,4 @@
+Agent {name} was on a top-secret mission to {verb} the {adjective} {noun}.
+The only problem? Their {noun} was {adjective} and kept {verb_ing}.
+"Don't worry," said {name}, "I've got a {adjective} plan."
+They {adverb} {verb_past} into the {place} and saved the day.

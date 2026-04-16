@@ -1,0 +1,19 @@
+Interviewer: "Tell me about yourself."
+
+You: "Well, I'm a {adjective} person who loves to {verb}. I'm originally from {place} and I have {number} years of experience {verb_ing} {plural_noun}."
+
+Interviewer: "Interesting! What would you say is your biggest weakness?"
+
+You: "Honestly, I tend to be too {adjective} when it comes to {adjective2} {plural_noun2}."
+
+Interviewer: "And your greatest strength?"
+
+You: "I'm exceptionally {adjective3} at {verb_ing} under pressure. Once, I {verb_past} a {noun} in just {number2} minutes!"
+
+Interviewer: "Perfect! Tell me about a time you {verb_past} {adverb} with a difficult {noun2}."
+
+You: "Well, I handled it by staying {adjective4} and remembering that {famous_person} once said: '{quote}'."
+
+Interviewer: "You're hired! Can you start on {day_of_week}?"
+
+You: "Absolutely! I'm ready for this {adjective5} opportunity!"

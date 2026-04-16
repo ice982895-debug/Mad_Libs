@@ -1,0 +1,31 @@
+The {adjective} Cooking Disaster
+
+{name} decides to {verb} dinner for {number} people.
+
+"I'll make a {adjective2} {food} with {adjective3} {sauce} and {adjective4} {side_dish}," says {name}.
+
+They {adverb} start by {verb_ing} {number2} {noun} into a {adjective5} {pot}.
+
+"Oops! I dropped {number3} {noun2}s!" exclaims {name}.
+
+They {adverb2} add {number4} cups of {noun3} - wait, that's {adjective6} {noun3}!
+
+The {noun4} begins to {verb_base} {adjective7} and smoke {adverb3}.
+
+"{exclamation}! The {noun5} is {adjective8}!" yells {name2} from the {place}.
+
+{name} tries to {verb} the situation by adding {adjective9} {noun6}.
+
+Now it's {adjective10} and smells like {adjective11} {noun7}.
+
+The phone rings. It's {name3}: "We're here for dinner!"
+
+{name} {adverb4} opens the {place2} and {adverb5} serves the {adjective12} {food2}.
+
+Everyone takes a {adjective13} bite...
+
+"{exclamation2}! This is so {adjective14}!" cries {name4}.
+
+"You should become a {job} {adverb6}!" adds {name5}.
+
+Turns out, {name}'s {adjective15} cooking disaster was actually {adjective16}!

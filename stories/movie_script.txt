@@ -1,0 +1,15 @@
+SCENE 1: Inside a {adjective} {place}
+
+{name}: "I can't believe you {verb_past} the {noun}!"
+
+{name2}: "Well, that's because I'm actually a {adjective} {noun2} from {place2}!"
+
+{name} looks {adverb} shocked and says, "{adjective} {exclamation}!"
+
+CUT TO: Exterior of a {adjective} building
+
+The two characters {verb} through the {place3} while being chased by a {adjective} {animal}.
+
+FINAL SCENE: They escape by {verb_ing} a {noun3} and drive off into the {adjective} {time_of_day}.
+
+THE END

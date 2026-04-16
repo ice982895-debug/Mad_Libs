@@ -1,0 +1,24 @@
+The {adjective} Detective Mystery
+
+Detective {name} was called to solve the Case of the Mysterious {noun}.
+
+"All the {plural_noun} in {place} have turned {color}!" explained Mayor {name2}.
+
+"That's {adjective2}!" said Detective {name}, stroking their {adjective3} {body_part}.
+
+The chief suspect was {adjective4} Mr. {name3}, who was seen {verb_ing} near the {place2} at {time}.
+
+When interrogated, Mr. {name3} claimed: "I was simply {verb_ing} my {noun2}, which is {adjective5}!"
+
+Detective {name} found three clues:
+1. A {color2} {noun3} near the {place3}
+2. {number} {adjective6} {plural_noun2} scattered {adverb}
+3. A note that read: "{adjective7} {noun4} will be {verb_past} soon!"
+
+"Aha!" cried Detective {name}. "The real culprit must be {adjective8} {name4}!"
+
+When confronted, {name4} admitted: "I {verb_past} the {plural_noun} because I was {adjective9} about the {noun5}."
+
+Detective {name} {adverb2} restored everything to {adjective10}, and the town celebrated with a {adjective11} party.
+
+CASE CLOSED!

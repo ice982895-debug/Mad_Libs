@@ -1,0 +1,25 @@
+The {adjective} Beach Adventure
+
+{name} arrived at the {place} Beach on a {adjective2} {day_of_week} afternoon.
+
+The water was {adjective3} and the sand was {color}.
+
+{name2}, {name}'s friend, was already there {verb_ing} on a {adjective4} {noun}.
+
+"The water is so {adjective5}! Let's go {verb_base}!" said {name2}.
+
+They ran {adverb} toward the water, kicking up {adjective6} {noun2}s.
+
+Suddenly, they spotted a {adjective7} {creature} swimming {adverb2}!
+
+"{exclamation}! That's the most {adjective8} thing I've ever {verb_past}!" screamed {name3}.
+
+They {adverb3} swam {adjective9} and discovered a {adjective10} {noun3} buried in the sand.
+
+"This looks {adjective11}!" said {name2}, holding the mysterious {object}.
+
+Inside was a {color2} {noun4} and a note that read: "I {adjective13} {noun5} will reward you!"
+
+As the sun set over the {place2}, {name} and {name2} felt {adjective12} about their {adjective13} discovery.
+
+What a {adjective14} day at the beach!

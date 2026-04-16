@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mad Libs Adventure</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="app">
+        <!-- Home Page -->
+        <div id="home-page" class="page active">
+            <div class="container">
+                <header class="header">
+                    <h1>🎮 Mad Libs Adventure 🎮</h1>
+                    <p class="subtitle">Create hilarious stories by filling in random words!</p>
+                </header>
+
+                <button class="btn btn-primary btn-large" onclick="showModesPage()">
+                    ▶ Start Playing
+                </button>
+
+                <button class="btn btn-secondary" onclick="showStatsPage()">
+                    📊 View Statistics
+                </button>
+
+                <footer class="footer">
+                    <p>Fill in words to create hilarious mad lib stories!</p>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Modes Page -->
+        <div id="modes-page" class="page">
+            <div class="container">
+                <header class="header">
+                    <h1>🎮 Choose Your Game Mode</h1>
+                    <p class="subtitle">Pick your difficulty and challenge level</p>
+                </header>
+
+                <div id="modes-grid" class="grid-container"></div>
+
+                <button class="btn btn-secondary" onclick="showHomePage()">← Back</button>
+            </div>
+        </div>
+
+        <!-- Stories Page -->
+        <div id="stories-page" class="page">
+            <div class="container">
+                <header class="header">
+                    <h1>📖 Select a Story</h1>
+                    <p class="subtitle" id="mode-display"></p>
+                </header>
+
+                <div id="stories-grid" class="grid-container"></div>
+
+                <button class="btn btn-secondary" onclick="showModesPage()">← Back</button>
+            </div>
+        </div>
+
+        <!-- Game Page -->
+        <div id="game-page" class="page">
+            <div class="container">
+                <div class="game-header">
+                    <h1 id="game-title">Mad Libs Game</h1>
+                    <div class="game-info">
+                        <span id="progress"></span>
+                        <span id="mode-badge"></span>
+                    </div>
+                </div>
+
+                <div id="prompts-container" class="prompts-container"></div>
+
+                <button class="btn btn-primary btn-large" onclick="submitAnswers()">
+                    ✨ Generate Story ✨
+                </button>
+
+                <button class="btn btn-secondary small" onclick="showHomePage()">← Cancel</button>
+            </div>
+        </div>
+
+        <!-- Results Page -->
+        <div id="results-page" class="page">
+            <div class="container">
+                <header class="header">
+                    <h1>✨ Your Mad Libs Story ✨</h1>
+                </header>
+
+                <div id="story-result" class="story-box"></div>
+
+                <button class="btn btn-primary" onclick="showHomePage()">Play Again</button>
+                <button class="btn btn-secondary" onclick="showStatsPage()">View Stats</button>
+            </div>
+        </div>
+
+        <!-- Stats Page -->
+        <div id="stats-page" class="page">
+            <div class="container">
+                <header class="header">
+                    <h1>📊 Your Statistics</h1>
+                </header>
+
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-label">Games Played:</span>
+                        <span class="stat-value" id="stat-games">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Words Entered:</span>
+                        <span class="stat-value" id="stat-words">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Stories Completed:</span>
+                        <span class="stat-value" id="stat-stories">0</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" onclick="showHomePage()">← Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

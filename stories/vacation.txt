@@ -1,0 +1,5 @@
+Dear Diary,
+Today I went to {place}. It was so {adjective}! I saw a {noun} {verb_ing} near the {noun2}.
+I ate a {adjective} {food} and it tasted like {adjective2} {plural_noun}.
+Wish you were here!
+Love, {name}

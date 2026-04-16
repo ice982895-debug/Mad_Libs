@@ -1,0 +1,25 @@
+The {adjective} School Day
+
+BELL RINGS
+
+It's {time} and {name} walks into their {adjective2} classroom at {place} School.
+
+"Good morning, class!" says their {adjective3} teacher, Mr./Ms. {name2}.
+
+Today's lesson is about {subject}, which is {adjective4}.
+
+{name3} raises their hand and asks: "Why do we need to learn about {noun}?"
+
+"Great question!" replies Mr./Ms. {name2}. "It will help you {verb} in your future career as a {job}!"
+
+During lunch, {name} sits with their friend {name4} and they discuss their {adjective5} lunch: {food} sandwiches with {adjective6} {noun2}s.
+
+After school, they go to their {sport} practice, where they {verb_ing} on a {adjective7} field.
+
+The coach shouts: "Run {adverb}! Kick the {noun3} {adverb2}! You're doing {adjective8}!"
+
+By the end of the day, {name} is {adjective9} and ready to {verb_base} at home.
+
+They think: "School is {adjective10}, but I learned so much today!"
+
+THE END

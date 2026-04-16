@@ -1,0 +1,32 @@
+The {adjective} Birthday Party
+
+Today is {name}'s {adjective2} birthday!
+
+Their best friend {name2} has planned a {adjective3} party at {place}.
+
+The decorations are {adjective4}: {color} {noun} and {color2} {plural_noun} hanging {adverb} from the ceiling.
+
+"{exclamation}! This is so {adjective5}!" says {name}.
+
+The cake is {adjective6} and shaped like a {noun2}. It tastes like {flavor}.
+
+The menu includes {adjective7} {food} with {adjective8} {noun3}, {adjective9} {beverage}, and {adjective10} {dessert}.
+
+Games include:
+- Pin the {noun4} on the {creature}
+- {adjective11} Musical {plural_noun2}
+- The {adjective12} Scavenger Hunt
+
+{name3} wins the scavenger hunt by finding {number} {adjective13} {plural_noun3} {adverb2}.
+
+As a prize, they receive a {adjective14} {noun5}.
+
+During the piñata, {name4} hits it {adverb3} and {adjective15} {plural_noun4} fall everywhere!
+
+Everyone sings "Happy Birthday" in a {adjective16} way.
+
+{name} receives {number2} {adjective17} presents, including a {adjective18} {noun6}.
+
+"This was the most {adjective19} birthday ever!" says {name} {adverb4}.
+
+THE END

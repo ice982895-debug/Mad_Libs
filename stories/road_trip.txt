@@ -1,0 +1,31 @@
+The {adjective} Road Trip
+
+{name} and {name2} are {verb_ing} on a {adjective2} road trip across {place}!
+
+They're driving a {color} {noun} that smells like {noun2}.
+
+"This will be the most {adjective3} adventure!" says {name} {adverb}.
+
+Their first stop is {place2}, home to the {adjective4} {noun3}.
+
+"Look at this {adjective5} {sight}!" cries {name2}.
+
+They eat {adjective6} {food} at a {adjective7} {restaurant}.
+
+Day 2: They arrive at {place3}, where they see {number} {adjective8} {animal}s {verb_ing} {adverb2}.
+
+"I can't believe it!" says {name}.
+
+Day 3: {place4} is {adjective9} with {adjective10} {plural_noun}. They {verb_base} {adverb3} through a {adjective11} {museum}.
+
+Day 4: They hike up a {adjective12} {noun4} and see a {adjective13} {noun5} at the top.
+
+"The view is so {adjective14}!" gasps {name2}.
+
+Day 5: They visit {place5}, where they meet a {adjective15} {person} named {name3}.
+
+"You both look {adjective16}!" says {name3}.
+
+Day 6: Exhausted and {adjective17}, they {adverb4} return home.
+
+"That was the most {adjective18} road trip ever!" they say {adverb5}.
