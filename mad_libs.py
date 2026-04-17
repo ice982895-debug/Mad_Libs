@@ -64,7 +64,7 @@ class MadLibsGame:
             'verb_ing': ['running', 'sleeping', 'cooking', 'laughing', 'singing', 'dancing', 'flying', 'swimming'],
             'verb_past': ['jumped', 'crashed', 'whispered', 'exploded', 'bounced', 'vanished', 'sparkled', 'tumbled'],
             'adverb': ['quickly', 'happily', 'silently', 'loudly', 'gracefully', 'awkwardly', 'suddenly', 'gradually'],
-            'name': ['Alice', 'Bob', 'Charlie', 'Diana', 'Ethan', 'Fiona', 'George', 'HenrySofia'],
+            'name': ['Alice', 'Bob', 'Charlie', 'Diana', 'Ethan', 'Fiona', 'George', 'Henry', 'Sofia'],
             'place': ['Paris', 'Mars', 'Narnia', 'jungle', 'castle', 'underwater city', 'forest', 'island'],
             'animal': ['giraffe', 'octopus', 'sloth', 'dragon', 'unicorn', 'ferret', 'lemur', 'flamingo'],
             'color': ['purple', 'neon green', 'silver', 'orange', 'turquoise', 'magenta', 'gold', 'lime'],
@@ -434,33 +434,42 @@ class MadLibsGame:
         self.games_played += 1
         story_name = selected_file[:-4].replace('_', ' ').title()
         mode_display = f"{self.current_mode.title() if self.current_mode else 'Unknown'} Mode"
-        if story_name not in self.stories_completed:
-            self.stories_completed.append(f"{story_name} ({mode_display})")
+        self.stories_completed.append(f"{story_name} ({mode_display})")
 
         return True
 
     def main_menu(self):
         """Main menu loop."""
-        while True:
-            self.display_menu()
-            choice = input("Enter your choice (1-4): ").strip()
-            
-            if choice == '1':
-                self.play_mad_libs()
-            elif choice == '2':
-                self.display_statistics()
-            elif choice == '3':
-                self.display_instructions()
-            elif choice == '4':
-                print("\n🎉 Thanks for playing Mad Libs Adventure! Goodbye! 🎉\n")
-                break
-            else:
-                print("❌ Invalid choice. Please enter 1, 2, 3, or 4.")
+        try:
+            while True:
+                self.display_menu()
+                try:
+                    choice = input("Enter your choice (1-4): ").strip()
+                except EOFError:
+                    print("\n⚠️  Input stream closed. Exiting...")
+                    break;
+                
+                if choice == '1':
+                    self.play_mad_libs()
+                elif choice == '2':
+                    self.display_statistics()
+                elif choice == '3':
+                    self.display_instructions()
+                elif choice == '4':
+                    print("\n🎉 Thanks for playing Mad Libs Adventure! Goodbye! 🎉\n")
+                    break
+                else:
+                    print("❌ Invalid choice. Please enter 1, 2, 3, or 4.")
+        except KeyboardInterrupt:
+            print("\n\n🎉 Thanks for playing Mad Libs Adventure! Goodbye! 🎉\n")
 
 def main():
     """Entry point for the game."""
     game = MadLibsGame()
-    game.main_menu()
+    try:
+        game.main_menu()
+    except KeyboardInterrupt:
+        print("\n\n🎉 Thanks for playing Mad Libs Adventure! Goodbye! 🎉\n")
 
 if __name__ == "__main__":
     main()

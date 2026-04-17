@@ -2,6 +2,8 @@ from flask import Flask, render_template, request, jsonify, session
 from mad_libs import MadLibsGame
 import os
 import json
+import random
+import re
 
 app = Flask(__name__)
 app.secret_key = 'mad_libs_secret_key_2026'
@@ -73,17 +75,33 @@ def start_game():
     else:
         words_to_ask = len(placeholders)
     
-    # Prepare prompts
+    # Prepare prompts with word options
     prompts = []
     for i in range(words_to_ask):
         placeholder = placeholders[i]
         hint = game.get_placeholder_hint(placeholder) if mode_info['show_hints'] else ''
+        
+        # Get word options
+        word_options = []
+        placeholder_lower = placeholder.lower()
+        
+        # Find matching word category
+        for word_type, words in game.default_words.items():
+            if word_type in placeholder_lower:
+                word_options = random.sample(words, min(4, len(words)))
+                break
+        
+        # Fallback if no category match
+        if not word_options:
+            word_options = random.sample(game.default_words['default'], 4)
+        
         prompts.append({
             'index': i,
             'placeholder': placeholder,
             'clean_name': placeholder.replace('_', ' ').title(),
             'hint': hint,
-            'total': words_to_ask
+            'total': words_to_ask,
+            'word_options': word_options
         })
     
     return jsonify({
@@ -117,7 +135,6 @@ def submit_game():
     completed_story = template.format(**user_inputs)
     
     # Auto-fill any remaining unfilled placeholders
-    import re
     remaining = re.findall(r'\{(.*?)\}', completed_story)
     for placeholder in remaining:
         random_word = game.get_random_word(placeholder)
